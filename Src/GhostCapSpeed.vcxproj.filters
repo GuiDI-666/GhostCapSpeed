@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Entry">
+      <UniqueIdentifier>{891e5b6c-e00e-49bb-a46c-e42ebd836048}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameStarter">
+      <UniqueIdentifier>{cf73837f-6b75-458b-b630-2b49e69e14be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tools">
+      <UniqueIdentifier>{8132176c-b449-4b8e-a6c4-90c0c03eb2ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tools\HardBreak">
+      <UniqueIdentifier>{cbeee384-53b5-4b66-adbf-7687a577edcf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tools\Filer">
+      <UniqueIdentifier>{4c7644ff-f1a5-437f-b95a-e7fc9fdd7e91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameSDK">
+      <UniqueIdentifier>{812998e5-02d5-49f4-915a-896df2bb2c43}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameSDK\PacketData">
+      <UniqueIdentifier>{3b58d03c-099f-4474-8d91-899abf39fc6d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Entry</Filter>
+    </ClCompile>
+    <ClCompile Include="GameStarter.cpp">
+      <Filter>GameStarter</Filter>
+    </ClCompile>
+    <ClCompile Include="Handler.cpp">
+      <Filter>GameSDK</Filter>
+    </ClCompile>
+    <ClCompile Include="HardBreak.cpp">
+      <Filter>Tools\HardBreak</Filter>
+    </ClCompile>
+    <ClCompile Include="PacketData.cpp">
+      <Filter>GameSDK\PacketData</Filter>
+    </ClCompile>
+    <ClCompile Include="Filer.cpp">
+      <Filter>Tools\Filer</Filter>
+    </ClCompile>
+    <ClCompile Include="Config.cpp" />
+    <ClCompile Include="LuaExecutor.cpp">
+      <Filter>GameSDK</Filter>
+    </ClCompile>
+    <ClCompile Include="MessageInterceptor.cpp">
+      <Filter>GameSDK</Filter>
+    </ClCompile>
+    <ClCompile Include="SettingsWindow.cpp">
+      <Filter>GameStarter</Filter>
+    </ClCompile>
+    <ClCompile Include="RuntimeSettings.cpp">
+      <Filter>GameStarter</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>Entry</Filter>
+    </ClInclude>
+    <ClInclude Include="GameStarter.h">
+      <Filter>GameStarter</Filter>
+    </ClInclude>
+    <ClInclude Include="Logger.hpp">
+      <Filter>Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="LuaExecutor.h">
+      <Filter>GameSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="Memory.hpp">
+      <Filter>Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Modules.hpp">
+      <Filter>Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="Xor.hpp">
+      <Filter>Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="GameSDK.h">
+      <Filter>GameSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="Offsets.h">
+      <Filter>GameSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="HardBreak.h">
+      <Filter>Tools\HardBreak</Filter>
+    </ClInclude>
+    <ClInclude Include="PacketData.h">
+      <Filter>GameSDK\PacketData</Filter>
+    </ClInclude>
+    <ClInclude Include="Struct.h">
+      <Filter>GameSDK\PacketData</Filter>
+    </ClInclude>
+    <ClInclude Include="Filer.h">
+      <Filter>Tools\Filer</Filter>
+    </ClInclude>
+    <ClInclude Include="Cofig.h" />
+    <ClInclude Include="GemSync.h"><Filter>GameSDK\PacketData</Filter></ClInclude>
+    <ClInclude Include="KartIdPatch.h"><Filter>GameSDK\PacketData</Filter></ClInclude>
+    <ClInclude Include="MessageInterceptor.h">
+      <Filter>GameSDK</Filter>
+    </ClInclude>
+    <ClInclude Include="SettingsWindow.h">
+      <Filter>GameStarter</Filter>
+    </ClInclude>
+    <ClInclude Include="RuntimeSettings.h">
+      <Filter>GameStarter</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

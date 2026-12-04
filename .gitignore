@@ -1,0 +1,21 @@
+# Build output
+bin/
+IntermediateFile/
+Releases/
+Backups/
+.vs/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.dll
+*.lib
+*.exe
+
+# Internal working dirs
+codexwork/
+geminiwork/
+Docs/
+Tools/
+测试性能/
